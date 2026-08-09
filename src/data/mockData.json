@@ -1,0 +1,40 @@
+{
+  "student": {
+    "name": "Alex",
+    "avatarUrl": "",
+    "streak": 11,
+    "totalDays": 60,
+    "completedDays": 11,
+    "currentDay": 12,
+    "startDate": "2026-06-01",
+    "lastActiveDate": "2026-08-07",
+    "missedDays": 2,
+    "achievements": [
+      { "id": "first_step", "title": "First Step", "icon": "👣", "unlocked": true, "description": "Completed Day 1" },
+      { "id": "week_warrior", "title": "Week Warrior", "icon": "🔥", "unlocked": true, "description": "7 day streak" },
+      { "id": "halfway", "title": "Halfway Hero", "icon": "🏆", "unlocked": false, "description": "Reach Day 30" },
+      { "id": "reflector", "title": "Deep Reflector", "icon": "💭", "unlocked": false, "description": "Write 7 reflections" }
+    ],
+    "reflections": [
+      { "day": 1, "text": "Learned that shipping beats perfect. Built a simple todo app.", "date": "2026-06-01" },
+      { "day": 5, "text": "API integration felt scary but doing it live helped.", "date": "2026-06-05" },
+      { "day": 11, "text": "Deploying to Vercel was way easier than expected.", "date": "2026-08-07" }
+    ]
+  },
+  "challengeProgress": {
+    "totalDays": 60,
+    "completedDays": 11,
+    "currentDay": 12,
+    "streak": 11,
+    "missedDays": 2,
+    "progressPercent": 18
+  },
+  "day12": {
+    "day": 12,
+    "title": "Day 12: CSS Grid",
+    "description": "Today's focus is on css grid. Build something small but complete.",
+    "task": "Create a working prototype that demonstrates css grid.",
+    "deliverables": ["Code repository", "Live deployment", "1-sentence reflection"],
+    "completed": true
+  }
+}
